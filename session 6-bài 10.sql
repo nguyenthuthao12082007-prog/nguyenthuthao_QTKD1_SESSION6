@@ -1,0 +1,9 @@
+SELECT *
+FROM PhieuMuon
+WHERE MaDocGia = 1 
+AND NgayTra NULL;
+
+DELETE FROM PhieuMuon
+WHERE MaDocGia = 1;
+DELETE FROM DocGia
+WHERE MaDocGia = 1;
